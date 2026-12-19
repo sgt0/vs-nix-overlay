@@ -13,7 +13,7 @@ in
   stdenv.mkDerivation rec {
     pname = "zscene";
     # renovate: datasource=github-releases depName=adworacz/zscene
-    version = "0.5";
+    version = "0.6";
 
     src = fetchFromGitHub {
       owner = "adworacz";
