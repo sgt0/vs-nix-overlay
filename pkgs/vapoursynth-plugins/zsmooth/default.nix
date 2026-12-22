@@ -7,19 +7,19 @@
   assets = {
     x86_64-linux = {
       suffix = "x86_64-linux-gnu";
-      hash = "sha256-O0iV+bexNfxBiA0SAQp+iimGV3IsqDKC2ny7nbZjvDA=";
+      hash = "sha256-DBYgRXHiUKB3ZjQtgnhtXVMvdLS6ob/vmjCs4xFM/f8=";
     };
     aarch64-linux = {
       suffix = "aarch64-linux-gnu";
-      hash = "sha256-zEx6X11zsfNMQqDp5CHI8S34t9QWIRqLGf3heKcucQM=";
+      hash = "sha256-/IorZ2/BwX8bF7pnMUU2ka5wnSqwacoaxkO2pMM9vVA=";
     };
     x86_64-darwin = {
       suffix = "x86_64-macos";
-      hash = "sha256-BO+nLwD85AcJBppz96dg7eZ+Oq9xTc5Ux17t8Ie+3qU=";
+      hash = "sha256-zrTKsGS6NuQQcvuoJw0bg40V2c7zb1MnPMmmymjvr/M=";
     };
     aarch64-darwin = {
       suffix = "aarch64-macos";
-      hash = "sha256-O2gv2T6tmwvS2PJwn7CvMLlFQfhEghOy8TKTnSt/P1Q=";
+      hash = "sha256-Dd8e4VteMptOgaIycN/rDLvofzMKyetPfMZH/iSrlF0=";
     };
   };
   asset =
@@ -29,7 +29,7 @@ in
   stdenv.mkDerivation rec {
     pname = "zsmooth";
     # renovate: datasource=github-releases depName=adworacz/zsmooth
-    version = "0.20.0";
+    version = "0.20.1";
 
     src = fetchurl {
       url = "https://github.com/adworacz/zsmooth/releases/download/${version}/zsmooth-${asset.suffix}.zip";
