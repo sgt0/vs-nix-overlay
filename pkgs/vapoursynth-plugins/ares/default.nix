@@ -10,13 +10,13 @@
 stdenv.mkDerivation rec {
   pname = "ares";
   # renovate: datasource=github-tags depName=ropagr/VapourSynth-AudioResample
-  version = "0.4.0";
+  version = "0.4.1";
 
   src = fetchFromGitHub {
     owner = "ropagr";
     repo = "VapourSynth-AudioResample";
     rev = "refs/tags/v${version}";
-    hash = "sha256-oUvxzW9okrX7xt2eo3lLb/OmKnwWRRf7fsdxqPvM5Mc=";
+    hash = "sha256-WbpI2SkNm/EYdmS+MZVDBDfyHTSlyeysgO3Lyf3Uhs4=";
   };
 
   patches = [
