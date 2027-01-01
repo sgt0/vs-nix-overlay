@@ -8,13 +8,13 @@
 stdenv.mkDerivation rec {
   pname = "removedirt";
   # renovate: datasource=github-tags depName=pinterf/RemoveDirt
-  version = "1.1";
+  version = "1.2";
 
   src = fetchFromGitHub {
     owner = "pinterf";
     repo = "RemoveDirt";
     rev = "refs/tags/v${version}";
-    hash = "sha256-564o1iB9MVoTGByakj1UEKaEEfGKKI6yXEgiLaDNdv4=";
+    hash = "sha256-kgkiV/auDl/ma2Ac933+UXvC0DbjPujWsn5ogYvyMYM=";
   };
 
   nativeBuildInputs = [
